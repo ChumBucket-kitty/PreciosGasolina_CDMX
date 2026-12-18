@@ -1,7 +1,7 @@
 {
     "_resumen_rapido": {
-        "ultima_actualizacion": "2026-12-17 12:46:41",
-        "promedio_regular_cdmx": "$23.77 MXN",
+        "ultima_actualizacion": "2026-12-18 12:32:44",
+        "promedio_regular_cdmx": "$23.79 MXN",
         "promedio_premium_cdmx": "$28.74 MXN",
         "total_estaciones_activas": 672
     },
@@ -1465,7 +1465,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 28.99
+                "premium": 29.29
             }
         },
         {
@@ -1633,7 +1633,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 28.99,
+                "premium": 29.19,
                 "diesel": 26.99
             }
         },
@@ -1686,8 +1686,8 @@
                 "lon": -99.21637
             },
             "precios": {
+                "regular": 24.99,
                 "premium": 29.39,
-                "regular": 24.69,
                 "diesel": 26.99
             }
         },
@@ -2125,7 +2125,7 @@
             },
             "precios": {
                 "regular": 22.99,
-                "premium": 27.7,
+                "premium": 27.79,
                 "diesel": 26.99
             }
         },
@@ -2244,8 +2244,8 @@
                 "lon": -99.15545
             },
             "precios": {
-                "premium": 29.49,
-                "regular": 23.99
+                "regular": 24.99,
+                "premium": 29.49
             }
         },
         {
@@ -2621,7 +2621,7 @@
                 "lon": -99.14518
             },
             "precios": {
-                "regular": 23.99,
+                "regular": 24.49,
                 "premium": 29.49,
                 "diesel": 27.0
             }
@@ -3041,7 +3041,7 @@
                 "lon": -99.25897
             },
             "precios": {
-                "regular": 23.29,
+                "regular": 23.99,
                 "premium": 27.79,
                 "diesel": 26.99
             }
@@ -3122,7 +3122,7 @@
                 "lon": -99.21012
             },
             "precios": {
-                "regular": 23.63,
+                "regular": 23.99,
                 "premium": 28.39,
                 "diesel": 26.99
             }
@@ -3368,7 +3368,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 28.69,
+                "premium": 28.89,
                 "diesel": 26.99
             }
         },
@@ -3436,8 +3436,8 @@
                 "lon": -98.97181
             },
             "precios": {
-                "regular": 22.77,
-                "premium": 27.15
+                "regular": 22.99,
+                "premium": 28.19
             }
         },
         {
@@ -3810,8 +3810,8 @@
                 "lon": -99.14312
             },
             "precios": {
-                "premium": 29.69,
-                "regular": 24.29
+                "regular": 24.99,
+                "premium": 29.69
             }
         },
         {
@@ -3984,8 +3984,8 @@
                 "lon": -99.13245
             },
             "precios": {
-                "premium": 29.69,
-                "regular": 24.49
+                "regular": 24.99,
+                "premium": 29.69
             }
         },
         {
@@ -4363,8 +4363,8 @@
                 "lon": -99.14552
             },
             "precios": {
-                "premium": 27.89,
-                "regular": 23.29
+                "regular": 23.29,
+                "premium": 27.89
             }
         },
         {
@@ -5401,8 +5401,8 @@
                 "lon": -99.21712
             },
             "precios": {
+                "regular": 24.99,
                 "premium": 29.49,
-                "regular": 24.69,
                 "diesel": 26.99
             }
         },
@@ -5663,7 +5663,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 27.28
+                "premium": 28.69
             }
         },
         {
@@ -6027,8 +6027,8 @@
                 "lon": -99.18762
             },
             "precios": {
+                "regular": 24.99,
                 "premium": 29.29,
-                "regular": 23.99,
                 "diesel": 26.99
             }
         },
@@ -7809,7 +7809,7 @@
                 "lon": -99.19423
             },
             "precios": {
-                "regular": 24.29,
+                "regular": 24.99,
                 "premium": 29.59,
                 "diesel": 26.99
             }
@@ -7906,8 +7906,8 @@
                 "lon": -99.24476
             },
             "precios": {
+                "regular": 23.99,
                 "premium": 29.49,
-                "regular": 24.69,
                 "diesel": 26.99
             }
         },
@@ -7975,8 +7975,8 @@
                 "lon": -99.24033
             },
             "precios": {
-                "premium": 29.39,
-                "regular": 24.69
+                "regular": 24.99,
+                "premium": 29.39
             }
         },
         {
@@ -8016,7 +8016,7 @@
                 "lon": -99.15266
             },
             "precios": {
-                "regular": 23.29,
+                "regular": 23.35,
                 "premium": 27.99,
                 "diesel": 26.99
             }
@@ -8303,7 +8303,7 @@
                 "lon": -99.02608
             },
             "precios": {
-                "regular": 23.99,
+                "regular": 24.99,
                 "premium": 29.69,
                 "diesel": 26.99
             }
@@ -8413,8 +8413,8 @@
                 "lon": -99.19154
             },
             "precios": {
+                "regular": 24.99,
                 "premium": 29.49,
-                "regular": 24.69,
                 "diesel": 26.99
             }
         },
@@ -8739,9 +8739,9 @@
                 "lon": -99.19173
             },
             "precios": {
-                "regular": 23.88,
+                "premium": 28.65,
                 "diesel": 27.0,
-                "premium": 28.65
+                "regular": 23.88
             }
         },
         {
