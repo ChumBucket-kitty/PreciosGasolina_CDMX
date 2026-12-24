@@ -1,9 +1,9 @@
 {
     "_resumen_rapido": {
-        "ultima_actualizacion": "2026-12-23 13:45:00",
+        "ultima_actualizacion": "2026-12-24 13:44:07",
         "promedio_regular_cdmx": "$23.82 MXN",
         "promedio_premium_cdmx": "$28.85 MXN",
-        "total_estaciones_activas": 672
+        "total_estaciones_activas": 673
     },
     "metadata": {
         "nota": "Filtro geográfico de alta precisión aplicado.",
@@ -763,8 +763,8 @@
                 "lon": -99.10468
             },
             "precios": {
-                "premium": 28.79,
-                "regular": 23.79
+                "regular": 23.99,
+                "premium": 28.79
             }
         },
         {
@@ -886,8 +886,8 @@
                 "lon": -99.15987
             },
             "precios": {
-                "premium": 28.39,
-                "regular": 23.59
+                "regular": 23.69,
+                "premium": 28.39
             }
         },
         {
@@ -1451,8 +1451,8 @@
                 "lon": -99.18319
             },
             "precios": {
-                "regular": 23.99,
-                "premium": 28.19
+                "premium": 28.39,
+                "regular": 23.99
             }
         },
         {
@@ -1502,7 +1502,7 @@
                 "lon": -99.17917
             },
             "precios": {
-                "regular": 22.99,
+                "regular": 23.29,
                 "premium": 28.59
             }
         },
@@ -1859,7 +1859,7 @@
                 "lon": -99.01958
             },
             "precios": {
-                "regular": 22.89,
+                "regular": 23.29,
                 "premium": 28.59,
                 "diesel": 26.99
             }
@@ -3275,7 +3275,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 28.78,
+                "premium": 29.11,
                 "diesel": 26.99
             }
         },
@@ -3957,7 +3957,7 @@
                 "lon": -99.04446
             },
             "precios": {
-                "regular": 22.89,
+                "regular": 23.29,
                 "premium": 28.59,
                 "diesel": 26.99
             }
@@ -3997,8 +3997,8 @@
                 "lon": -99.11069
             },
             "precios": {
+                "premium": 28.79,
                 "regular": 23.99,
-                "premium": 28.49,
                 "diesel": 26.99
             }
         },
@@ -6001,7 +6001,7 @@
             },
             "precios": {
                 "regular": 23.31,
-                "premium": 28.15,
+                "premium": 28.19,
                 "diesel": 26.98
             }
         },
@@ -6723,7 +6723,7 @@
                 "lon": -99.01736
             },
             "precios": {
-                "regular": 22.99,
+                "regular": 23.29,
                 "premium": 28.59,
                 "diesel": 26.99
             }
@@ -6737,7 +6737,7 @@
                 "lon": -99.0564
             },
             "precios": {
-                "regular": 22.89,
+                "regular": 23.29,
                 "premium": 28.59,
                 "diesel": 26.99
             }
@@ -8019,8 +8019,8 @@
             },
             "precios": {
                 "regular": 23.35,
-                "premium": 27.99,
-                "diesel": 26.85
+                "premium": 27.89,
+                "diesel": 26.89
             }
         },
         {
@@ -8566,8 +8566,7 @@
                 "lon": -99.04005
             },
             "precios": {
-                "premium": 28.3,
-                "regular": 23.57
+                "premium": 28.3
             }
         },
         {
@@ -8741,9 +8740,9 @@
                 "lon": -99.19173
             },
             "precios": {
-                "premium": 28.65,
+                "regular": 23.88,
                 "diesel": 27.0,
-                "regular": 23.88
+                "premium": 28.65
             }
         },
         {
@@ -9019,6 +9018,19 @@
                 "regular": 23.99,
                 "premium": 28.69,
                 "diesel": 27.0
+            }
+        },
+        {
+            "id": "30154",
+            "nombre": "Servicio Camycen, S.A. De C.V.",
+            "cre_id": "PL/26184/EXP/ES/2025",
+            "coords": {
+                "lat": 19.37426,
+                "lon": -99.19235
+            },
+            "precios": {
+                "regular": 23.79,
+                "premium": 28.99
             }
         },
         {
