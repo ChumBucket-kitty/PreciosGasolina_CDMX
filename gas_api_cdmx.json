@@ -1,6 +1,6 @@
 {
     "_resumen_rapido": {
-        "ultima_actualizacion": "2026-12-27 12:39:45",
+        "ultima_actualizacion": "2026-12-28 17:35:57",
         "promedio_regular_cdmx": "$23.83 MXN",
         "promedio_premium_cdmx": "$28.76 MXN",
         "total_estaciones_activas": 672
@@ -237,7 +237,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 29.34
+                "premium": 29.6
             }
         },
         {
@@ -3651,7 +3651,7 @@
                 "lon": -99.10093
             },
             "precios": {
-                "regular": 22.83,
+                "regular": 22.99,
                 "premium": 28.89
             }
         },
@@ -5346,7 +5346,7 @@
             },
             "precios": {
                 "regular": 23.99,
-                "premium": 28.85,
+                "premium": 28.95,
                 "diesel": 26.99
             }
         },
@@ -5971,7 +5971,7 @@
                 "lon": -99.00134
             },
             "precios": {
-                "regular": 22.71,
+                "regular": 22.89,
                 "premium": 27.99,
                 "diesel": 26.95
             }
@@ -7610,8 +7610,8 @@
                 "lon": -99.15698
             },
             "precios": {
-                "regular": 23.99,
-                "premium": 29.59
+                "premium": 29.59,
+                "regular": 23.99
             }
         },
         {
